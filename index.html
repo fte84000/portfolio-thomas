@@ -1,31 +1,118 @@
 <!doctype html>
 <html lang="fr">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portfolio de Thomas, graphiste freelance spécialisé en identité visuelle, UI et illustration.">
+  <meta name="description"
+    content="Portfolio de Thomas, graphiste freelance spécialisé en identité visuelle, UI et illustration.">
   <title>Thomas — Graphiste freelance</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
+
 <body>
-<header class="site-header"><a class="brand" href="#accueil">BeThom</a>
-  <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
-  <nav class="nav" aria-label="Navigation principale"><a href="#accueil">Accueil</a><a href="#articles">Blog</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a></nav>
-</header>
-<main>
-  <section class="hero wrap" id="accueil"><div class="hero-copy"><h1>Hi, je suis Thomas,<br>Graphiste</h1><p>Passionné par le code et le design, j'aide les entreprises et les créateurs à développer des identités mémorables, performantes et adaptées à leurs besoins. Mon objectif est de transformer vos idées en expériences numériques faciles et efficaces.</p><a class="button" href="assets/cv-thomas.pdf" download>Télécharger mon CV</a></div><img class="portrait" src="assets/portrait-thomas.png" alt="Portrait de Thomas, graphiste freelance"></section>
-  <section class="recent" id="articles"><div class="wrap"><div class="section-heading"><h2>Articles récents</h2><a href="#articles">Voir tout</a></div><div class="article-grid"><article class="card"><h3>Créer un design system à partir de zéro</h3><p class="meta">12 Feb 2020 <span>Design, Pattern</span></p><p>Dans cet article, je partage mon approche pour mettre en place un design system clair et efficace, afin de garantir une expérience visuelle fluide.</p></article><article class="card"><h3>Créer des icônes pixel perfect dans Figma</h3><p class="meta">12 Feb 2020 <span>Figma, Icon Design</span></p><p>Découvrez mes techniques pour concevoir des icônes nettes et précises dans Figma, adaptées aussi bien aux écrans web qu'aux applications mobiles.</p></article></div></div></section>
-  <section class="wrap projects" id="portfolio"><h2>Travaux en vedette</h2>
-    <article class="project"><img src="assets/dashboard.png" alt="Interface sombre d'un tableau de bord numérique"><div><h3>Design de tableaux de bord</h3><p class="tags">2020 <span>Dashboard</span></p><p>Un projet de conception d'interface utilisateur pour une plateforme de gestion. L'objectif était de proposer un tableau de bord intuitif et esthétique.</p></div></article>
-    <article class="project"><img src="assets/portraits.png" alt="Illustration abstraite et colorée pour un projet artistique"><div><h3>Portraits vibrants de 2020</h3><p class="tags">2019 <span>Illustration</span></p><p>Série d'illustrations numériques réalisées avec une palette de couleurs audacieuses, explorant l'identité et l'émotion à travers le portrait.</p></div></article>
-    <article class="project"><img src="assets/typographie.png" alt="Composition typographique dessinée à la main"><div><h3>36 jours de typographie</h3><p class="tags">2018 <span>Typography</span></p><p>Un projet créatif consistant à explorer et styliser les caractères de la typographie, inspiré par l'univers du design graphique.</p></div></article>
-  </section>
-  <section class="wrap contact" id="contact"><div class="contact-intro"><h2>Me contacter</h2><h3>Parlons-en</h3><p>Vous avez une grande idée ou un projet à développer et besoin d'aide ? Contactez-moi, je serai ravi d'échanger avec vous et de vous accompagner.</p><h3>Email</h3><a href="mailto:beebs@gmail.com">beebs@gmail.com</a><h3>Socials</h3><a href="#contact">Instagram</a><a href="#contact">Twitter</a><a href="#contact">Facebook</a></div>
-    <form action="mailto:beebs@gmail.com" method="post" enctype="text/plain"><label for="nom">Nom</label><input id="nom" name="nom" required><label for="email">Email</label><input id="email" name="email" type="email" required><label for="service">Quel service vous intéresse</label><select id="service" name="service"><option value="">Sélectionner</option><option>Identité visuelle</option><option>UI / Web design</option><option>Illustration</option></select><label for="budget">Budget</label><select id="budget" name="budget"><option value="">Sélectionner</option><option>Moins de 500 €</option><option>500–1 500 €</option><option>Plus de 1 500 €</option></select><label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea><button class="send" type="submit">Envoyer</button></form>
-  </section>
-</main><footer><div class="social-icons" aria-label="Réseaux sociaux"><a href="#contact" aria-label="Facebook">f</a><a href="#contact" aria-label="Instagram">◎</a><a href="#contact" aria-label="Twitter">♥</a><a href="#contact" aria-label="LinkedIn">in</a></div><small>Copyright ©2024 All rights reserved</small></footer><script src="script.js"></script>
-</body></html>
+  <header class="site-header"><a class="brand" href="#accueil">BeThom</a>
+    <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Navigation principale"><a href="#accueil">Accueil</a><a href="#articles">Blog</a><a
+        href="#portfolio">Portfolio</a><a href="#contact">Contact</a></nav>
+  </header>
+  <main>
+    <section class="hero wrap" id="accueil">
+      <div class="hero-copy">
+        <h1>Hi, Je suis Thomas,<br>Graphiste</h1>
+        <p>Passionné par le code et le design, j'aide les entreprises et les créateurs à développer des sites modernes,
+          performants et adaptés à leurs besoins. Mon objectif est de transformer vos idées en expériences numériques
+          fluides et efficaces.</p><a class="button" href="assets/cv-thomas.pdf" download>Télécharger mon CV</a>
+      </div><img class="portrait" src="assets/portrait-thomas.png" alt="Portrait de Thomas, graphiste freelance">
+    </section>
+    <section class="recent" id="articles">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2>Articles resents</h2><a href="#articles">View all</a>
+        </div>
+        <div class="article-grid">
+          <article class="card">
+            <h3>Créer un design system à partir de zéro</h3>
+            <p class="meta">12 Feb 2020 <span> | </span> <span>Design, Pattern</span></p>
+            <p>Dans cet article, je partage mon approche pour mettre en place un design system clair et efficace, afin
+              de garantir la cohérence visuelle d'un projet digital.</p>
+          </article>
+          <article class="card">
+            <h3>Créer des icônes pixel perfect dans Figma</h3>
+            <p class="meta">12 Feb 2020 <span> |  <span>Figma, Icon Design</span></p>
+            <p>Découvrez mes techniques pour concevoir des icônes nettes et précises dans Figma, adaptées aussi bien au
+              web qu'aux applications mobiles.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="wrap projects" id="portfolio">
+      <h2>Travaux en vedette</h2>
+      <article class="project"><img src="assets/dashboard.png" alt="Interface sombre d'un tableau de bord numérique">
+        <div>
+          <h3>Design de tableaux de bord</h3>
+          <p class="tags"><span class="year">2020</span><span>Dashboard</span></p>
+          <p>Un projet de conception d'interface utilisateur pour une plateforme de gestion. L'objectif était de
+            proposer un tableau de bord intuitif et esthétique.</p>
+        </div>
+      </article>
+      <article class="project"><img src="assets/portraits.png"
+          alt="Illustration abstraite et colorée pour un projet artistique">
+        <div>
+          <h3>Portraits vibrants de 2020</h3>
+          <p class="tags"><span class="year">2018</span><span>Illustration</span></p>
+          <p>Série d'illustrations numériques réalisées avec une palette de couleurs audacieuses, explorant l'identité
+            et l'émotion à travers le portrait.</p>
+        </div>
+      </article>
+      <article class="project"><img src="assets/typographie.png" alt="Composition typographique dessinée à la main">
+        <div>
+          <h3>36 jours de typographie</h3>
+          <p class="tags"><span class="year">2018</span><span>Typography</span></p>
+          <p>Un projet créatif consistant à explorer et styliser les caractères de la typographie, inspiré par l'univers
+            du design graphique.</p>
+        </div>
+      </article>
+    </section>
+    <section class="wrap contact" id="contact">
+      <div class="contact-intro">
+        <h2>Me contacter</h2>
+        <h3>Parlons-en</h3>
+        <p>Vous avez une grande idée ou un projet à développer et besoin d’aide ? Contactez-moi, je serai ravi
+          d’échanger avec vous et de vous accompagner.</p>
+        <h3>Email</h3><a href="mailto:beebs@gmail.com">beebs@gmail.com</a>
+        <h3>Socials</h3><a href="#contact">Instagram</a><a href="#contact">Twitter</a><a href="#contact">Facebook</a>
+      </div>
+      <form action="mailto:beebs@gmail.com" method="post" enctype="text/plain"><label for="nom">Nom</label><input
+          id="nom" name="nom" required><label for="email">Email</label><input id="email" name="email" type="email"
+          required><label for="service">Quel service vous intéresse</label><select id="service" name="service">
+          <option value="">Select project type</option>
+          <option>Identité visuelle</option>
+          <option>UI / Web design</option>
+          <option>Illustration</option>
+        </select><label for="budget">Budget</label><select id="budget" name="budget">
+          <option value="">Select project budget</option>
+          <option>Moins de 500 €</option>
+          <option>500–1 500 €</option>
+          <option>Plus de 1 500 €</option>
+        </select><label for="message">Message</label><textarea id="message" name="message" rows="5"
+          required></textarea><button class="send" type="submit">Envoyer</button></form>
+    </section>
+  </main>
+  <footer>
+    <div class="social-icons" aria-label="Réseaux sociaux">
+  <a href="#contact" aria-label="Facebook"><i class="fa-brands fa-square-facebook" aria-hidden="true"></i></a>
+  <a href="#contact" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+  <a href="#contact" aria-label="Twitter"><i class="fa-brands fa-twitter" aria-hidden="true"></i></a>
+  <a href="#contact" aria-label="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+</div><small>Copyright ©2024 All rights reserved</small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
