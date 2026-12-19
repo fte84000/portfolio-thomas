@@ -180,7 +180,7 @@ body {
     font-weight: 700;
     margin: 0 0 14px;
     color: var(--ink);
-    max-width: 250px;
+    max-width: none;
 }
 
 .card p {
